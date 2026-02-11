@@ -112,5 +112,5 @@ This project is open-source and available for educational use.
 
 ## ✨ Author
 
-**Bakr Ahmed**  
-GitHub: https://github.com/USERNAME
+**Bakr Mohammed**  
+GitHub: https://github.com/BakrMuqbil
