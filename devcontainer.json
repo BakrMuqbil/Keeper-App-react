@@ -1,0 +1,5 @@
+{
+  "name": "Node.js & Vite",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:0-18",
+  "postCreateCommand": "npm install && npm install gh-pages --save-dev"
+}
